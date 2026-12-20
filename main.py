@@ -13,6 +13,7 @@ def title():
           ░  ░  ░   ░  ░       ░  ░    ░ ░     ░           ░     ░        ░  ░          ░    ░ ░           ░              ░  ░   ░     ░ ░     
                                                           ░                                  ░ ░                                       ░ ░     """)
     print("")
+    sleep(1)
     print("Paris, one night in March. Four major jewels have vanished")
     print("from the Apollo Gallery of the Louvre Museum:")
     print("")
@@ -36,7 +37,7 @@ def main():
         "found_clues": []
         }
     title()
-    sleep(3)
+    sleep(1)
     print(f"Good evening, Detective {detective['name']}.")
     start_investigation(detective)
 

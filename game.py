@@ -161,7 +161,7 @@ def _chapter3(detective : dict, context: dict, truth: dict):
             print()
             print("By cross-checking the statements, you spot a clear contradiction.")
             _collect_clue(detective, "C05", truth)
-            add_to_log(f"Chapter 3: Detective {detective['name']} did the interrgation.")
+            add_to_log(f"Chapter 3: Detective {detective['name']} did the interrogation.")
             detective["chapter"] = 4
             press_enter()
             continu = False

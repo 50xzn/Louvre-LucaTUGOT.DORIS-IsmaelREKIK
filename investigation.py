@@ -23,18 +23,20 @@ def interrogate(detective : dict, code : str, truth :dict, context : dict):
         if element['name'] == person[1]:
             innocent,guilty = element['innocent'], element['guilty']
     number = randint(1, 10)
+    print(f"You question {person[1]}, {person[2]} (present last night).")
+    print(f"    {person[1]} states :", end=' ')
     if code != None and code in (truth.get('main_culprit'), truth.get('accomplice')):
         print(choice(guilty))
         if number <= 3:
-            print(f"{person[1]} looks calm.")
+            print("Body language: the witness is calm and answers precisely")
         else:
-            print(f"{person[1]} looks nervous")
+            print("Body language: the witness is nervous and stutters")
     else:
         print(choice(innocent))
         if number <= 3:
-            print(f"{person[1]} looks nervous.")
+            print("Body language: the witness is nervous and stutters")
         else:
-            print(f"{person[1]} looks calm")
+            print("Body language: the witness is calm and answers precisely")
     if code not in context['interrogated']:  
         context['interrogated'].append(code)
         detective["score"]+=5
